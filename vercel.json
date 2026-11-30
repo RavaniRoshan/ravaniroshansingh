@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://roshan-s-digital-twin.vercel.app/$1",
+      "statusCode": 301
+    }
+  ]
+}
